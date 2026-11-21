@@ -11,7 +11,7 @@
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
-📍 Cairo, Egypt · Open to relocate (Malaysia preferred) &nbsp;|&nbsp; 🎓 MSc Data Science & Analytics
+📍 Cairo, Egypt · Open to relocate (UAE, Saudi Arabia, Qatar) &nbsp;|&nbsp; 🎓 MSc Data Science & Analytics
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mahmoudkamal20518@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamal-mahmoud-14208136b)
@@ -23,7 +23,7 @@
 
 ## 🎯 What I'm looking for
 
-AI Engineer, Machine Learning Engineer and Data Scientist roles. I studied and interned in Kuala Lumpur and I'm ready to relocate.
+AI Engineer, Machine Learning Engineer and Data Scientist roles. I completed my master's and an industry placement in Kuala Lumpur and I'm ready to relocate to the Gulf.
 
 ---
 
@@ -40,7 +40,7 @@ AI Engineer, Machine Learning Engineer and Data Scientist roles. I studied and i
 
 ## 💼 Experience
 
-**Data Analyst Intern** · Data Solutions Sdn Bhd, Kuala Lumpur · *Jun 2026 - Nov 2026*
+**Data Analyst** (industry placement) · Data Solutions Sdn Bhd, Kuala Lumpur · *Jun 2026 - Nov 2026*
 
 - Cleaned and validated Malaysian court judgment and legislation data for eLaw.my using Python, Pandas and SQL
 - Found and fixed errors in titles, courts, citations and dates
