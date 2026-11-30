@@ -34,13 +34,13 @@ AI Engineer, Machine Learning Engineer and Data Scientist roles. I completed my 
 | 🤖 **[AI Customer Support Agent](https://github.com/OverStarData/ai-support-agent)** | Support chatbot running **Qwen3 8B locally with Ollama** | RAG with ChromaDB + Sentence-Transformers · order lookup via tool calling · escalates to a human · **15 automated tests** |
 | 📉 **Customer Churn Prediction** | Predicts which customers will leave | **ROC-AUC 0.845** on **7,043** records · served through a Flask app |
 | 📊 **HR Analytics Dashboard** | KPI and workforce trends | Built in Tableau |
-| 🌙 **[Muslim Flow](https://muslim-flow.com)** | My own website and Android app | Prayer times, Quran and Qibla · 39 website languages · 50 app languages · Cloudflare Pages · GA4 and multilingual SEO |
+| 🌙 **[Muslim Flow](https://muslim-flow.com)** | My own website and Android app | Prayer times, Quran and Qibla · multilingual website and app · Cloudflare Pages · GA4 and multilingual SEO |
 
 ---
 
 ## 💼 Experience
 
-**Data Analyst** (industry placement) · Data Solutions Sdn Bhd, Kuala Lumpur · *Jun 2026 - Nov 2026*
+**Generative AI Engineer** (internship) · Data Solutions Sdn Bhd, Kuala Lumpur · *Jun 2026 - Present*
 
 - Cleaned and validated Malaysian court judgment and legislation data for eLaw.my using Python, Pandas and SQL
 - Found and fixed errors in titles, courts, citations and dates
