@@ -1,90 +1,142 @@
 <div align="center">
 
-# Hi, I'm Mahmoud Kamal
+<img src="./header.svg" alt="Mahmoud Kamal, AI Engineer: LLMs, RAG and Machine Learning" width="100%">
 
-### AI Engineer · Data Scientist
+[![Email](https://img.shields.io/badge/Email-0b1220?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:mahmoudkamal20518@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b1220?style=for-the-badge)](https://www.linkedin.com/in/kamal-mahmoud-14208136b)
+[![Website](https://img.shields.io/badge/muslim--flow.com-0b1220?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://muslim-flow.com)
+[![Google Play](https://img.shields.io/badge/Google_Play-0b1220?style=for-the-badge&logo=googleplay&logoColor=38bdf8)](https://play.google.com/store/apps/details?id=com.mahmoud.muslimflow)
 
-**I build AI applications: LLM apps with retrieval-augmented generation (RAG), machine learning models and the data work behind them.**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
-Cairo, Egypt · Open to relocate (UAE, Saudi Arabia, Qatar) &nbsp;|&nbsp; MSc Data Science & Analytics
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mahmoudkamal20518@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamal-mahmoud-14208136b)
-[![Muslim Flow](https://img.shields.io/badge/muslim--flow.com-2E7D32?style=flat-square&logo=googlechrome&logoColor=white)](https://muslim-flow.com)
+**[Projects](#projects)** &nbsp;•&nbsp; **[Experience](#experience)** &nbsp;•&nbsp; **[Skills](#skills)** &nbsp;•&nbsp; **[Education](#education)**
 
 </div>
 
----
+AI Engineer with a Master's degree in Data Science and Analytics, working on LLM applications, retrieval-augmented generation (RAG), multi-agent workflows and AI automation.
 
-## What I'm looking for
-
-AI Engineer, Machine Learning Engineer and Data Scientist roles. I completed my master's degree and worked at Data Solutions in Kuala Lumpur, and I am ready to relocate to the Gulf.
+**Open to:** AI Engineer · Machine Learning Engineer · Data Scientist
 
 ---
 
-## Featured projects
+## Projects
 
-| Project | What it does | Highlights |
-|---|---|---|
-| **[AI Customer Support Agent](https://github.com/OverStarData/ai-support-agent)** | Support chatbot running **Qwen3 8B locally with Ollama** | RAG with ChromaDB + Sentence-Transformers · order lookup via tool calling · escalates to a human · **15 automated tests** |
-| **[Customer Churn Prediction](https://github.com/OverStarData/customer-churn-analytics)** | Predicts which customers will leave | **ROC-AUC 0.845** on **7,043** records · predictions served through a Flask app |
-| **[HR Analytics Dashboard](https://github.com/OverStarData/HR-Analytics-Dashboard-Tableau)** | KPI and workforce trends | Built in Tableau |
-| **[Muslim Flow](https://muslim-flow.com)** | My own website and Android app | Prayer times, Quran and Qibla · multilingual website and Android app · Cloudflare Pages · Google Analytics 4 and per-language SEO |
+| Project | What it is | Key point | Built with |
+|:--|:--|:--|:--|
+| **[AI Support Agent](https://github.com/OverStarData/ai-support-agent)** | Customer support chatbot on a local LLM | 15 evaluation cases | Qwen3, Ollama, ChromaDB, Flask |
+| **[Churn Prediction](https://github.com/OverStarData/customer-churn-analytics)** | Predicts which customers will leave | ROC-AUC 0.845 | scikit-learn, Flask |
+| **[HR Dashboard](https://github.com/OverStarData/HR-Analytics-Dashboard-Tableau)** | Workforce analytics | 8,950 records | Tableau, Excel |
+| **[Muslim Flow](https://muslim-flow.com)** | My own web and Android app | 39 languages | Web, Android |
+
+<details open>
+<summary><b>AI Support Agent: how it works</b></summary>
+<br>
+
+```mermaid
+flowchart LR
+    U([Customer]) --> F["Flask API<br/>login + rate limits"]
+    F --> A{{"Agent<br/>Qwen3 8B"}}
+    A --> O[("Orders and shipping<br/>SQLite")]
+    A --> K[("Knowledge base<br/>ChromaDB RAG")]
+    A --> R["Refund request<br/>checked by guardrails"]
+    A --> H["Human support ticket"]
+```
+
+| Part | Detail |
+|:--|:--|
+| Retrieval | `bge-small-en-v1.5` embeddings, top 3 matches from ChromaDB |
+| Routing | Simple order and tracking questions go straight to the right tool |
+| Safety | The model can request a refund but never decides to approve one |
+| Evaluation | Tool choice, order ID extraction and escalation |
+| Shipping | Conversation memory, JSON logging, Docker, Gunicorn |
+
+</details>
+
+<details>
+<summary><b>Churn Prediction: model comparison</b></summary>
+<br>
+
+Trained on 7,043 telecom customer records and tested on 1,409.
+
+| Model | ROC-AUC | Recall | Precision |
+|:--|:-:|:-:|:-:|
+| Logistic Regression | 0.845 | **0.80** | 0.51 |
+| Random Forest (tuned) | 0.843 | 0.75 | 0.54 |
+| Gradient Boosting (used in the app) | **0.845** | 0.50 | **0.68** |
+
+Logistic Regression catches more leavers. Gradient Boosting raises fewer false alarms.
+
+</details>
+
+<details>
+<summary><b>HR Dashboard: preview and live version</b></summary>
+<br>
+
+Hiring, terminations, demographics and salary, in summary and detail views. [**Open on Tableau Public →**](https://public.tableau.com/views/FinalHRProject_17500909538910/HRSummery)
+
+<img src="./hr-dashboard.jpg" alt="HR dashboard overview built in Tableau" width="100%">
+
+</details>
+
+<details>
+<summary><b>Muslim Flow: the product</b></summary>
+<br>
+
+Prayer times, the Quran, Qibla and more. Privacy-first with local storage and no account needed. I own it from system design to production release.
+
+[Website](https://muslim-flow.com) · [Google Play](https://play.google.com/store/apps/details?id=com.mahmoud.muslimflow)
+
+</details>
 
 ---
 
 ## Experience
 
-**Generative AI Engineer** · Data Solutions Sdn Bhd, Kuala Lumpur · *Jun 2026 - Present*
+| Role | Company | Dates |
+|:--|:--|:--|
+| **Generative AI Engineer** | Data Solutions Sdn Bhd (eLaw.my) | Jun 2026 – Dec 2026 |
+| **Founder & Software Developer** | Muslim Flow | Oct 2026 – Present |
+| **Data Science Specialist** | Two-Way Trading Solutions | Aug 2025 – May 2026 |
 
-- Cleaned and structured Malaysian court judgment and legislation data for eLaw.my using Python, Pandas and SQL
-- Found and fixed errors in titles, courts, citations and dates
-- Analyzed the data and presented findings in Excel and Tableau
+<details>
+<summary><b>What I did in each role</b></summary>
 
-**Data Science Specialist** · Two-Way Trading Solutions, Remote (part-time) · *Aug 2025 - May 2026*
+#### Generative AI Engineer
+- Built Python, Pandas and SQL pipelines to clean and structure Malaysian court decision and legislative corpora
+- Developed automated validation workflows to fix metadata errors in case titles, courts, citations and judgment dates
+- Prepared structured legal text for NLP, retrieval and generative AI search, and reported corpus quality in Tableau and Excel
 
----
+#### Founder & Software Developer
+- Designed, built and launched a web and Android app, published on Google Play
+- Engineered offline-capable media caching and account-free workflows
 
-## Education
+#### Data Science Specialist
+- Analyzed commercial, pricing and shipment data with Python, SQL and Pandas
+- Built scikit-learn models for demand estimation, pricing analysis and supplier performance
+- Automated data cleaning and reporting with Python scripts and interactive dashboards
 
-- **Master of Data Science and Analytics**, Lincoln University College (2025 - 2026)
-- **Bachelor of Computer Science**, Benha University (2020 - 2024)
-- Generative AI Training Program, GeeksforGeeks (2026)
-- Artificial Intelligence Training, Impact Training Center (2024)
+</details>
 
 ---
 
 ## Skills
 
-**Used in my projects**
-
-`Python` `SQL` `Pandas` `NumPy` `scikit-learn` `Flask` `Ollama` `Qwen3` `RAG` `ChromaDB` `Sentence-Transformers` `Tool Calling` `Tableau` `Excel` `Git` `GitHub`
-
-**Machine learning**
-
-`Logistic Regression` `Random Forest` `XGBoost` `Feature Engineering` `Cross-Validation` `Hyperparameter Tuning` `ROC-AUC` `F1` `Precision` `Recall`
-
-**Learning and exploring**
-
-`LangChain` `LlamaIndex` `CrewAI` `MCP` `Hugging Face` `FAISS` `pgvector` `TensorFlow` `Keras` `Docker` `AWS` `PySpark`
+| Area | Tools and methods |
+|:--|:--|
+| **Generative AI & Agents** | LLMs, RAG, Multi-Agent Workflows, AI Automation, Prompt Engineering, LangChain, CrewAI, n8n, Hugging Face, Ollama, Embeddings, Sentence-Transformers |
+| **AI Evaluation & Deployment** | AI Agent Evaluation, LLM Output Testing, Local LLM Deployment, Flask, REST APIs, Docker, AWS, Git, GitHub |
+| **Machine & Deep Learning** | TensorFlow, Keras, Transformers, NLP, CNN, LSTM, Scikit-learn, XGBoost, Random Forest, Feature Engineering, Hyperparameter Tuning, ROC-AUC, F1 |
+| **Programming & Data** | Python, SQL, Pandas, NumPy, Data Cleaning, EDA, Selenium, BeautifulSoup |
+| **Databases** | Vector Databases, BigQuery |
+| **Visualization** | Tableau, Excel, Matplotlib |
 
 ---
 
-## Currently working on
+## Education
 
-- Advanced RAG: chunking, retrieval quality and evaluation
-- AI agents with tools and memory
-- Deploying LLM applications
+| Qualification | Institution | Date |
+|:--|:--|:--|
+| **Master of Data Science and Analytics** | Lincoln University College | 2025 – 2026 |
+| **Bachelor of Computer Science** | Benha University | 2020 – 2024 |
+| Generative AI Training Program | GeeksforGeeks | Aug 2026 |
+| Artificial Intelligence Training | Impact Training Center | Sep 2024 |
 
----
-
-<div align="center">
-
-*Building AI applications from model to deployment.*
-
-</div>
+**Languages:** Arabic (native) · English (professional)
